@@ -1,0 +1,46 @@
+event_date,event,article_count,expected_dir,pre_avg_score,event_score,signal_on_day,signal_correct,event_day_return,post_avg_return
+2022-02-22,Oil price nears $100 and stock markets fall as Russia orders troops into Ukraine,32097,bullish,,-0.0172,bullish,False,1.41,0.92
+2022-02-23,‘Computer says road’: call for change to ‘crude’ planning models,35132,bearish,-0.0172,0.1206,bullish,False,-0.27,1.32
+2022-02-24,Scott Morrison dismisses fuel excise cuts amid ‘temporary’ petrol price hikes,44823,bullish,0.0517,0.5371,bullish,True,0.77,1.6
+2022-02-25,Australia has virtually zero economic leverage over Moscow,38007,bearish,0.2135,0.4216,bullish,False,-1.31,6.27
+2022-03-08,Joe Biden bans Russian oil imports in ‘powerful blow to Putin’s war machine’,44093,bullish,0.2377,0.148,bullish,True,3.6,-4.31
+2022-03-09,"Russian bond default ‘imminent’, as inflation jumps; markets surge as oil falls back – as it happened",46132,bearish,0.1929,0.111,bullish,False,-12.13,-1.71
+2022-05-31,What does EU’s partial oil ban mean for Russia and rest of Europe?,34665,bearish,,0.1155,bullish,False,-0.35,0.83
+2022-09-29,US charges Russian billionaire Oleg Deripaska with violating sanctions,31532,bearish,0.0641,0.0993,bullish,False,-1.12,1.53
+2022-10-10,UK announces sanctions against Iran’s morality police,32734,bearish,-0.1281,0.4734,bullish,False,-1.63,-1.53
+2022-10-12,Vladimir Putin blames the west for energy market disruptions,32932,bearish,0.2897,0.0494,bullish,False,-2.33,-0.66
+2023-02-07,Russia-Ukraine war at a glance: what we know on day 349 of the invasion,25505,bullish,0.0483,0.0496,bullish,True,4.09,0.96
+2023-03-24,You be the judge: should my girlfriend get over her addiction to lip balm?,37467,bearish,-0.2817,0.0035,bullish,False,-1.0,2.83
+2023-03-27,Poole harbour oil spill has potential to cause substantive damage,35108,bullish,0.0035,0.0278,bullish,True,5.13,0.97
+2023-03-28,Poole harbour oil spill washes up on wildlife haven Brownsea Island,35748,bullish,0.0278,0.0958,bullish,True,0.54,2.41
+2023-06-14,US government toughens rules on chemicals used to break up oil slicks,40227,bearish,-0.2407,-0.1908,neutral,True,-1.66,1.1
+2023-06-20,"Canada is on fire, and big oil is the arsonist",42780,bearish,,-0.2734,neutral,True,-1.78,-0.37
+2023-06-21,Climate campaigner takes Surrey oil drilling case to supreme court,45930,bullish,-0.2734,-0.3161,bearish,False,2.88,-1.45
+2023-06-22,Oligarchs’ cash could help rebuild Ukraine – but don’t let them buy their way out of sanctions,50719,bearish,-0.2947,-0.205,neutral,True,-4.16,-0.1
+2024-01-12,Houseplant of the week: false castor oil plant,41986,bullish,0.0153,0.2454,bullish,True,0.92,-0.39
+2024-03-26,US and UK unveil sanctions against Chinese state-backed hackers over alleged ‘malicious’ attacks,41709,bearish,-0.1229,-0.013,bullish,True,-0.4,0.85
+2024-03-27,Russia-Ukraine war: Russian foreign ministry claims it’s ‘extremely hard to believe’ Islamic State could launch Moscow attack – as it happened,41303,bearish,-0.0679,-0.0069,bullish,True,-0.33,1.44
+2024-06-20,Rishi Sunak floats sanctions on young people for refusing national service,34859,bullish,-0.2455,-0.2127,neutral,False,0.74,-0.32
+2024-07-25,The bombshell legal ruling that made it impossible for Australia to delay sanctions against Israeli settlers,34301,bullish,-0.3178,-0.2061,neutral,False,0.89,-1.59
+2024-08-21,Oil firms and dark money fund push by Republican states to block climate laws,35410,bearish,0.0039,0.0675,bullish,False,-2.85,2.49
+2024-09-11,UK imposes sanctions on 10 ships in crackdown on Russia’s shadow oil fleet,35991,bullish,-0.0614,-0.0062,bullish,False,2.37,1.37
+2024-12-03,Stock market Santa rally underway; South Korean won hits two-year low as martial law declared – as it happened,36129,bullish,-0.5797,-0.4305,bearish,False,2.7,-0.56
+2024-12-04,England’s Ben Stokes demands answers from ICC after latest over-rate sanctions,41592,bearish,-0.5051,-0.189,neutral,True,-2.0,-0.07
+2025-03-19,"Bringing back ‘golden ticket’ visas ‘a big mistake’, Magnitsky sanctions architect warns Dutton",33058,bullish,-0.2397,-0.302,neutral,False,0.39,0.96
+2025-06-03,Are Lindsey Graham’s contortions about to prod Trump into Russia sanctions?,34022,bullish,-0.1305,-0.2148,neutral,False,1.42,0.74
+2025-06-04,‘Another snake-oil salesman’s pitch’: US workers wary of Trump’s steel deal,33132,bearish,-0.1727,-0.3606,bearish,True,-0.88,1.28
+2025-06-10,EU calls for lower price cap on Russian oil in move to tighten sanctions,36322,bearish,0.1159,0.0076,bullish,False,-0.47,2.58
+2025-06-13,"Oil surges after Israel’s attack on Iran, risking ‘stagflationary shock’ – as it happened",36732,bullish,-0.0281,0.4523,bullish,True,7.26,1.31
+2025-10-01,Taiwan now biggest importer of Russian naphtha despite being Ukraine ally,34851,bearish,-0.1803,-0.232,neutral,True,-0.95,-0.04
+2025-10-02,Iran may release hundreds of thousands of Afghan refugees into Iraq and Turkey,36689,bearish,-0.1976,-0.2235,neutral,True,-2.1,1.0
+2025-10-23,"Will US sanctions on Russian oil companies be effective, and why is Trump imposing them now?",39904,bullish,-0.3355,-0.0501,neutral,False,5.62,-0.39
+2026-01-05,"Dense, sticky and heavy: why Venezuelan crude oil appeals to US refineries",40521,bullish,0.0532,0.1358,bullish,True,1.74,0.37
+2026-01-07,Trump claims Venezuela is set for an oil boom after US attack – history points to a bumpy road ahead,42631,bearish,0.0394,-0.0839,neutral,True,-2.0,2.05
+2026-03-02,Middle East crisis pushes up oil prices – and could drive inflation rises too,45032,bullish,-0.3335,0.9192,bullish,True,6.28,6.38
+2026-03-03,Iran has largely halted oil and gas exports through strait of Hormuz,47027,bullish,0.9192,0.7263,bullish,True,4.67,6.28
+2026-03-04,Labor says Australia won’t run out of fuel due to the Iran conflict. So how much do we have and how long will it last?,48597,bullish,0.8228,0.6386,bullish,True,0.13,8.32
+2026-03-05,Australian petrol retailers accused of price gouging over rising fuel costs amid Iran war,46017,bullish,0.7614,0.3915,bullish,True,8.51,8.23
+2026-03-06,US grants waiver to allow India to buy Russian oil amid Iran war,45873,bullish,0.5855,0.2701,bullish,True,12.21,-3.84
+2026-03-09,Rachel Reeves warns fuel retailers not to make ‘excess profits’ from oil crisis; G7 ‘stands ready’ to release crude reserves – as it happens,51672,bullish,0.2701,0.6449,bullish,True,4.26,1.36
+2026-03-10,Ukraine war briefing: Trump set to ease oil-related sanctions following Putin call,54600,bearish,0.6449,0.4105,bullish,False,-11.94,3.03
+2026-03-12,"If oil price shocks weren’t bad enough, Trump’s war could have other unintended consequences",54949,bullish,0.4856,0.4788,bullish,True,9.72,-1.08
